@@ -1,0 +1,3 @@
+- Implemented backend microservice skeleton using Spring Boot and Maven, exposing REST endpoints and ready for service wiring and persistence integration.
+- Structured project for production with a Maven build and Spring Boot plugin, enabling simple CI/CD pipeline integration.
+- Demonstrated best-practice Java packaging and controller design patterns to support future feature growth and maintainability.
